@@ -1,5 +1,10 @@
 # Site vitrine pour artisan du bâtiment
 
+**Le site est en ligne ici : https://renov-artisan.surge.sh**
+
+Le code complet est dans ce dépôt : tu peux le télécharger, le modifier et
+l'héberger où tu veux. Rien n'est verrouillé.
+
 Un site d'une page, prêt à remplir. Pas de logiciel à installer, pas d'abonnement,
 pas de compte à créer. Tu double-cliques sur `index.html` et le site s'ouvre.
 
@@ -101,9 +106,14 @@ Le formulaire apparaît tout seul.
 
 ## Mettre le site en ligne
 
-Le site est constitué de simples fichiers : n'importe quel hébergeur l'accepte.
-Le plus simple et gratuit : **Netlify Drop** — va sur `app.netlify.com/drop`,
-glisse le dossier entier dans la page, et le site est en ligne en dix secondes.
+Le site tourne déjà sur **https://renov-artisan.surge.sh** (hébergement Surge,
+gratuit). Cette adresse est publiée depuis le compte de la personne qui a
+fabriqué le site : pour republier dessus il faut ses identifiants.
+
+Tu veux ton propre hébergement ? C'est du fichier statique, n'importe qui
+l'accepte. Le plus simple et gratuit : **Netlify Drop** — va sur
+`app.netlify.com/drop`, glisse le dossier entier dans la page, et le site est
+en ligne en dix secondes, sans même créer de compte.
 
 Pour un vrai nom de domaine (`mon-entreprise.fr`, environ 12 € par an), tu peux
 l'acheter chez OVH ou Gandi et le brancher ensuite. Le site fonctionne

@@ -104,9 +104,13 @@ Avant de me dire que c'est fini :
 ```
 Lis CLAUDE.md dans ce dossier.
 
-Je veux mettre ce site en ligne. Explique-moi les options gratuites, dis-moi
-laquelle tu recommandes pour quelqu'un qui n'est pas développeur, et
-guide-moi pas à pas. Je n'ai pas de compte d'hébergement pour l'instant.
+Le site est déjà en ligne sur https://renov-artisan.surge.sh, mais cette
+adresse est publiée depuis le compte Surge de quelqu'un d'autre : je ne peux
+pas republier dessus.
+
+Je veux donc mon propre hébergement. Explique-moi les options gratuites,
+dis-moi laquelle tu recommandes pour quelqu'un qui n'est pas développeur, et
+guide-moi pas à pas. Je n'ai aucun compte d'hébergement pour l'instant.
 
 Dis-moi aussi ce que coûte un nom de domaine et comment le brancher ensuite.
 ```

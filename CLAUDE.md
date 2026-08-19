@@ -141,10 +141,38 @@ console.log('largeur doc', document.documentElement.scrollWidth);
 
 ## Mise en ligne
 
-Le site est constitué de fichiers statiques : n'importe quel hébergeur
-l'accepte. Le plus simple et gratuit : glisser le dossier sur
-**app.netlify.com/drop**. GitHub Pages, Vercel, Cloudflare Pages ou un
-hébergement mutualisé classique fonctionnent aussi.
+**Le site est déjà en ligne ici : https://renov-artisan.surge.sh**
+
+Il est hébergé sur **Surge**, gratuitement. Le compte qui le publie
+appartient à la personne qui a fabriqué ce site — donc **tu ne pourras pas
+republier sur cette adresse** sans ses identifiants. Ce n'est pas un
+problème : les fichiers t'appartiennent, tu peux les héberger où tu veux.
+
+### Pour republier sur la même adresse (si tu as les identifiants Surge)
+
+```bash
+npm install --global surge   # une seule fois
+surge . renov-artisan.surge.sh
+```
+
+Vérifie ensuite que la page répond vraiment : `curl -I https://renov-artisan.surge.sh`.
+Surge répartit les domaines sur plusieurs serveurs et certains tombent en
+panne ; si tu obtiens une erreur de connexion, republie sous un autre nom
+(`surge . un-autre-nom.surge.sh`) plutôt que de chercher la cause.
+
+### Pour héberger ailleurs (aucun compte requis)
+
+Le site n'est que des fichiers statiques, sans serveur ni base de données.
+N'importe quel hébergeur l'accepte :
+
+- **Netlify Drop** — va sur `app.netlify.com/drop` et glisse le dossier
+  dans la page. En ligne en dix secondes, sans créer de compte.
+- **GitHub Pages** — gratuit si le code est sur GitHub.
+- **Cloudflare Pages**, **Vercel**, ou n'importe quel hébergement mutualisé
+  classique (OVH, Infomaniak…) : dépose les fichiers par FTP, ça marche.
+
+Aucune configuration de serveur n'est nécessaire — pas de Node, pas de PHP,
+pas de règle de réécriture.
 
 Un vrai nom de domaine coûte une douzaine d'euros par an chez OVH ou Gandi.
 Les fichiers appartiennent au propriétaire du site : il peut changer
